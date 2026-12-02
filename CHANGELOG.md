@@ -11,7 +11,7 @@ numbers above it moves. The leading number moves only for a major overhaul of th
 
 ## [4.50.0] - 2026-11-19
 - Added Wolves of Mordor Weeklies
-- fixed Pughlak for germen Client
+- fixed Pughlak for german Client
 
 ## [4.49.6] - 2026-08-20
 
