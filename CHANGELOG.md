@@ -4,6 +4,11 @@ Versions are `<major>.<lotro update>.<release>`. The middle number is the LOTRO 
 build targets, and the last number counts fixes and changes within it, resetting when either of the
 numbers above it moves. The leading number moves only for a major overhaul of the plugin itself.
 
+## [4.51.0] - 2026-12-02
+- Added Wolves of Mordor Instances
+- Added Grey Mountains Instances
+- Added The Depths of Kidzul-kâlah
+
 ## [4.50.0] - 2026-11-19
 - Added Wolves of Mordor Weeklies
 - fixed Pughlak for germen Client
